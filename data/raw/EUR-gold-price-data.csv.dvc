@@ -1,5 +1,5 @@
 outs:
-- md5: ec9ba85ffeb068d4d4c793257cf87ae0
-  size: 247022
+- md5: 1d76060f8b93887256e455bc2363dbc6
+  size: 247193
   hash: md5
   path: EUR-gold-price-data.csv
